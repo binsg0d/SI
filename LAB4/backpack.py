@@ -16,10 +16,11 @@ ITEMS = [
     ("Książka", 0.5, 300),
     ("Czapka", 0.2, 100),
     ("Rękawiczki", 0.3, 150),
+
 ]
 
 N = len(ITEMS)
-CAPACITY = 6.0
+CAPACITY = 10.0
 MAX_TOTAL_VALUE = sum(value for _, _, value in ITEMS)
 
 POP_SIZE = 100
